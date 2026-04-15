@@ -1,0 +1,13 @@
+# Firebase
+firebase-config.js
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Backend DB
+backend/medibook.db
